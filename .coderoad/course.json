@@ -1,0 +1,26 @@
+{
+    "title": "Intro to JavaScript",
+    "description": "Learn basics step by step",
+    "steps": [
+        {
+            "title": "Create a variable",
+            "instructions": "Create a variable called x and assign it value 5",
+            "tests": [
+                {
+                    "type": "code",
+                    "code": "return typeof x !== 'undefined' && x === 5;"
+                }
+            ]
+        },
+        {
+            "title": "Create a function",
+            "instructions": "Create a function called greet that returns 'Hello'",
+            "tests": [
+                {
+                    "type": "code",
+                    "code": "return typeof greet === 'function' && greet() === 'Hello';"
+                }
+            ]
+        }
+    ]
+}
